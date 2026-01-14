@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Comercial – Solución Financiera Cloud | Ariel Betancor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-family-sans: 'Inter', sans-serif;
+            --color-background: #f8f9fa;
+            --color-surface: #ffffff;
+            --color-text-primary: #1e293b;
+            --color-text-secondary: #64748b;
+            --color-accent: #0f172a;
+            --color-accent-light: #4f46e5;
+            --color-border: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --border-radius: 8px;
+            --color-warning-bg: #fff7ed;
+            --color-warning-text: #9a3412;
+            --color-highlight: #dbeafe;
+        }
+        body { font-family:var(--font-family-sans); margin:0; padding:40px 20px; background-color:var(--color-background); color:var(--color-text-primary); line-height:1.7; }
+        .container { max-width:850px; margin:0 auto; background-color:var(--color-surface); padding:50px 60px; box-shadow:var(--shadow); border-radius:var(--border-radius); }
+        
+        /* Header */
+        header { text-align:center; margin-bottom:50px; }
+        header img { max-width:180px; margin-bottom:20px; } 
+        header h1 { color:var(--color-accent); margin:0; font-size:2.2em; font-weight:700; letter-spacing:-0.5px; }
+        header p { color:var(--color-text-secondary); font-size:1.05em; margin:8px 0 0; }
+        
+        /* Titles */
+        h2 { color:var(--color-accent); padding-bottom:12px; margin-top:45px; margin-bottom:25px; font-size:1.25em; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; border-bottom:1px solid var(--color-border); }
+        h3 { color:var(--color-text-primary); margin-top:25px; margin-bottom:15px; font-size:1.15em; font-weight:600; }
+        
+        /* Text & Lists */
+        p, ul { margin-bottom:15px; color:var(--color-text-secondary); font-size: 0.95em; }
+        p strong, ul b { color:var(--color-text-primary); font-weight:600; }
+        ul { list-style-type:none; padding-left:0; }
+        ul li { margin-bottom:12px; padding-left:24px; position:relative; }
+        ul li::before { content:'✓'; position:absolute; left:0; color:#10b981; font-weight:700; }
+        
+        /* Special Feature Box */
+        .feature-box { background-color: var(--color-background); border: 1px solid var(--color-border); border-radius: var(--border-radius); padding: 20px; margin-bottom: 25px; }
+        .feature-box h4 { margin-top: 0; margin-bottom: 10px; color: var(--color-accent); font-size: 1em; }
+        .feature-box ul li::before { color: var(--color-accent-light); }
+
+        /* Tables */
+        table { width:100%; border-collapse:collapse; margin-top:25px; margin-bottom:30px; font-size:0.95em; }
+        table th, table td { padding:18px 15px; text-align:left; border-bottom:1px solid var(--color-border); }
+        table th { color:var(--color-text-secondary); font-weight:600; text-transform:uppercase; font-size:0.8em; letter-spacing:1px; background-color: #f8fafc; }
+        table td { color:var(--color-text-primary); }
+        table tbody tr:last-child td { border-bottom:none; }
+        
+        /* Total Highlighting */
+        .total-row td { background-color: var(--color-highlight); font-weight: 700; color: var(--color-accent); border-top: 2px solid var(--color-accent-light); }
+        .monthly-row td { background-color: #f0fdf4; font-weight: 700; color: #166534; }
+
+        /* Legal Notice */
+        .legal-notice { margin-top: 40px; padding: 20px; background-color: var(--color-warning-bg); border-left: 4px solid #f97316; border-radius: 4px; font-size: 0.85em; color: var(--color-warning-text); }
+        .legal-notice strong { color: #c2410c; }
+
+        .footer { text-align:center; margin-top:60px; padding-top:30px; border-top:1px solid var(--color-border); font-size:0.85em; color:#94a3b8; }
+
+        @media (max-width: 768px) {
+            body { padding:20px 10px; }
+            .container { padding:30px 20px; }
+            header h1 { font-size: 1.8em; }
+            table thead { display:none; }
+            table, table tbody, table tr, table td { display:block; width:100%; }
+            table tr { margin-bottom:15px; border:1px solid var(--color-border); border-radius:var(--border-radius); padding:5px 15px; }
+            table td { display:flex; justify-content:space-between; text-align:right; padding:12px 0; border:none; border-bottom:1px dashed var(--color-border); }
+            table tr td:last-child { border-bottom:none; }
+            table td::before { content: attr(data-label); font-weight:600; text-align:left; padding-right:15px; color:var(--color-text-primary); }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <img src="https://ademasistemas.com/static/logo.png" alt="Logo Adema Sistemas">
+        <h1>Solución Integral de Financiación Cloud</h1>
+        <p>Propuesta Tecnológica Personalizada</p>
+    </header>
+
+    <main>
+        <h2>Datos del Proyecto</h2>
+        <p><strong>Cliente:</strong> Ariel Betancor</p>
+        <p><strong>Fecha:</strong> 14 de Enero de 2026</p>
+        <p><strong>Servicio:</strong> Implementación de Plataforma Cloud + Módulos a Medida</p>
+
+        <h2>La Solución</h2>
+        <p>Propongo la implementación de una <strong>infraestructura tecnológica en la nube</strong> diseñada para profesionalizar y automatizar su operatoria financiera. Esta solución le permitirá administrar capitales, clientes y cobros desde cualquier dispositivo, garantizando seguridad y accesibilidad 24/7.</p>
+
+        <h2>Alcance del Sistema</h2>
+        <ul>
+            <li><b>Administración Centralizada:</b> Digitalización completa de legajos y operaciones.</li>
+            <li><b>Motor Financiero Automatizado:</b> Cálculo preciso de cuotas, intereses, moras y refinanciaciones.</li>
+            <li><b>Firma Electrónica Biométrica:</b> Tecnología de captura de firmas, IP y geolocalización para contratos y pagarés (según legislación vigente).</li>
+            <li><b>Inteligencia de Datos:</b> Integración con reportes de situación crediticia para minimizar riesgos.</li>
+        </ul>
+
+        <h2>Desarrollos Exclusivos Solicitados</h2>
+        <p>Para adaptar la plataforma exactamente a su flujo de trabajo, desarrollaremos las siguientes herramientas de productividad:</p>
+        
+        <div class="feature-box">
+            <h4>1. Automatización de Cobranza vía WhatsApp</h4>
+            <p>Implementación de disparadores directos en el panel de control. Permitirá enviar reclamos de deuda personalizados con un solo clic, abriendo WhatsApp con los datos del cliente y montos precargados, eliminando errores de tipeo y ahorrando tiempo operativo.</p>
+        </div>
+
+        <div class="feature-box">
+            <h4>2. Centro de Alertas y Vencimientos</h4>
+            <p>Nuevo módulo preventivo configurable. El sistema monitoreará automáticamente los plazos y generará un listado diario de clientes próximos a vencer (según los días de anticipación que usted defina), facilitando una gestión de cobro proactiva.</p>
+        </div>
+
+        <div class="feature-box">
+            <h4>3. Simulador de Operaciones en Tiempo Real</h4>
+            <p>Widget de "Venta Rápida" integrado en el escritorio principal. Diseñado para la atención al público, permitirá proyectar créditos, calcular cuotas y márgenes al instante, y convertir esa simulación en una solicitud formal con un solo clic.</p>
+        </div>
+
+        <h2>Inversión Económica</h2>
+        <p>La estructura de costos se divide en una puesta en marcha inicial (licenciamiento y personalización) y un mantenimiento operativo mensual.</p>
+
+        <h3>A. Puesta en Marcha y Personalización (Pago Único)</h3>
+        <table>
+            <thead>
+            <tr>
+                <th>Detalle del Servicio</th>
+                <th style="text-align:right;">Inversión (ARS)</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td data-label="Detalle">Alta de Servicio, Licencia de Uso y Configuración Cloud<br>
+                <small style="color:var(--color-text-secondary); font-size:0.85em;">Incluye setup inicial, despliegue de seguridad y puesta en producción.</small></td>
+                <td data-label="Inversión">$ 80.000</td>
+            </tr>
+            <tr>
+                <td data-label="Detalle">Desarrollo de Funciones a Medida<br>
+                <small style="color:var(--color-text-secondary); font-size:0.85em;">
+                    Cálculo: 2 hs de desarrollo (30 USD/h) cotizadas al tipo de cambio ref: $1.453,49.<br>
+                    Incluye: Módulos de WhatsApp, Alertas y Simulador.
+                </small></td>
+                <td data-label="Inversión">$ 90.000</td>
+            </tr>
+            <tr class="total-row">
+                <td data-label="Detalle">TOTAL INVERSIÓN INICIAL</td>
+                <td data-label="Inversión">$ 170.000</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <h3>B. Infraestructura y Servicio (Mensual)</h3>
+        <table>
+            <thead>
+            <tr>
+                <th>Detalle del Servicio</th>
+                <th style="text-align:right;">Valor Mensual (ARS)</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td data-label="Detalle">
+                    <b>Servicio Cloud & Soporte</b><br>
+                    <small>Incluye: Hosting de alta disponibilidad, seguridad SSL, backups mensuales y soporte técnico continuo.</small>
+                </td>
+                <td data-label="Valor Mensual" class="monthly-row">
+                    <b>$ 35.000 ARS</b><br>
+                    <small>Mensuales</small>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+
+        <div class="legal-notice">
+            <p><strong>IMPORTANTE: LIMITACIÓN DE RESPONSABILIDAD</strong></p>
+            <p>Esta solución tecnológica provee herramientas avanzadas para la generación de documentos y captura de firmas electrónicas con datos biométricos (geolocalización, IP, traza digital). </p>
+            <p><strong>Adema Sistemas actúa exclusivamente como proveedor de tecnología.</strong> La validez jurídica y fuerza ejecutiva de la documentación generada dependen de la legislación vigente y la interpretación de los tribunales competentes. Se recomienda encarecidamente la revisión de los modelos de contrato y operatoria por parte de sus asesores legales. Adema Sistemas queda exenta de responsabilidad ante litigios derivados de la validez legal de dicha documentación.</p>
+        </div>
+
+        <h2>Cronograma y Pasos a Seguir</h2>
+        <ul>
+            <li>Aprobación de presupuesto y abono del <strong>50% de la Inversión Inicial</strong> ($ 85.000).</li>
+            <li>Plazo de despliegue y programación de módulos: <strong>3 a 5 días hábiles</strong>.</li>
+            <li>El abono mensual (ARS) comienza a regir una vez entregada la plataforma operativa.</li>
+        </ul>
+
+    </main>
+
+    <div class="footer">
+        <p>Gracias por la oportunidad de potenciar su negocio.</p>
+        <p>© 2026 Adema Sistemas – Innovación Financiera.</p>
+    </div>
+</div>
+</body>
+</html>
